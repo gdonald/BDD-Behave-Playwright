@@ -3,6 +3,31 @@
 All notable changes to `BDD::Behave::Playwright` are documented here. Versions
 follow semver (MAJOR.MINOR.PATCH).
 
+## v0.9.2 - 2026-12-07
+
+### Added
+
+- Opt-in Chromium net log. Pass `net-log => True` to `playwright-page` or
+  `BDD::Behave::Playwright.install`, or set `PLAYWRIGHT_NET_LOG`, and each
+  browser launch writes `net-log-<pid>-<launch>.json` to the artifacts
+  directory.
+
+### Changed
+
+- `have-text`, `have-value`, and `have-attribute` no longer wait on
+  Playwright's action timeout when the locator matches no element. They fail
+  within the matcher's own `timeout` and report an empty text, an empty value,
+  or a missing attribute.
+- `have-attribute` failure messages say "the attribute was missing" when the
+  element has no such attribute.
+- `have-title` and `have-current-path` failure messages and descriptions quote
+  a string expectation.
+
+### Removed
+
+- The mkdocs documentation under `docs-src`. The manual is now at
+  https://behave.dev/docs/BDD-Behave-Playwright/overview.
+
 ## v0.9.1 - 2026-07-10
 
 ### Added

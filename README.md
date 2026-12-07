@@ -56,7 +56,7 @@ describe 'signing up', {
 
 ## Documentation
 
-Full docs are built from `docs-src` with mkdocs.
+The manual is at https://behave.dev/docs/BDD-Behave-Playwright/overview.
 
 ## License
 
